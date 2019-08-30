@@ -1,4 +1,5 @@
-o	Wiki Information: 10.89 light years away. Tidally locked. Mass 1.35 Gravity 1.12 sunlight 1.38. Orbits sun every 9.9 days. No seasons. Monthly hurricane used for time reference.  Storm 1 is the beginning of time.
+o	Wiki Information: 
+10.89 light years away. Tidally locked. Mass 1.35 Gravity 1.12 sunlight 1.38. Orbits sun every 9.9 days. No seasons. Monthly hurricane used for time reference.  Storm 1 is the beginning of time.
 
 o	My changes.
 
