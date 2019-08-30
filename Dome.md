@@ -1,0 +1,11 @@
+o	Originally built from 3D printed steel under aluminum.  Didn’t have energy to melt titanium and 3D printer made of titanium.  Each triangular panel used up total battery reserve from lead acid battery bank.
+
+o	Dome based on Nagoya dome in Japan.
+
+o	Heat solution – Cupola and retractable screen retracted by hand cranks 60 m above ground. 190 m diameter.  3D printed Tubular steel supports weaker lattice above of iron and glass.
+
+o	Can't can't stay inside the Dome because it's too hot. Dome glass is scratched from Sand. Hank sees a storm coming.  Have to pull out meteorologist soon. Need to find a place to stay to sleep tonight Storm is Coming. No shelter because Dome is too hot. Normally could sleep outside but the storm looks too severe and dangerous. Sari panics and brings out meteorologist. Texan.
+
+o	Dome made on pile of dirt then dirt removed. Hank has to find way to top.
+
+o	Need enough energy to run clean room to make solar cells and electronics
