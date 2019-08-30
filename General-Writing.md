@@ -1,5 +1,4 @@
-o	Check wording if can say differently than expected because of the character.
-o	Make sure themes are closed as well as plots closed
+o	
 o	Add try-fail sequences to conflicts.
 o	Remove Purple language unless it really adds the punch you want like at the end of the chapter
 o	Chapters have beginning middle and end, cut chapters at peak of excitement
