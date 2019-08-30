@@ -1,6 +1,7 @@
 o	Wiki Information: 10.89 light years away. Tidally locked. Mass 1.35 Gravity 1.12 sunlight 1.38. Orbits sun every 9.9 days. No seasons. Monthly hurricane used for time reference.  Storm 1 is the beginning of time.
 
 o	My changes.
+	Eyeball World
 	Magnetic field twice as strong as earth – more iron than nickel in core moving faster.  Core temperature is hotter due to tidal heating  10 day Solar orbit.  Heating of iron in solar side of core cycles rapidly to cool side.  Magnetic field is unstable due to a lack of corolius force
 
 	Southern Pangea and Northern Oceanic Ice Age
@@ -35,3 +36,10 @@ o	My changes.
 	In the slow case, Coriolis effects are relatively insignificant, so we get subpolar convergence from all directions.
 
 	Now, as for those mysterious hurricanes, I don't believe them to be permanent as such - rather, they're spawned from a permanent crescent-shaped "front" with a radius of between 15 and 30 degrees, centered on and to the east of the subsolar pole. It's visible as a prominent region, in one way or another, in almost every figure corresponding to the rapid case. Of particular interest are figures 1 (maximal temperatures), 2 (maximal precipitation), 11 (maximally divergent surface winds), and, in this context, the top-right panel of figure 6. That last one indicates "angular momentum fluxes" - atmospheric vortices, basically - as colour contours, with red indicating strong counterclockwise and blue strong clockwise rotation (or vice versa, possibly). The panel shows neighbouring maxima along an arc stretching from 30 degrees north to south. The vertical axis represents altitude here, so at 30 degrees, this front exists at ground-level; closer to the equator, it exists higher up. Prime conditions for the formations of cyclones, clearly.
+
+o	Monthly hurricane used for time reference. 
+ 
+o	Major Meteor shower once a year (after 3 storms) Meteor 1 is the beginning of time.
+
+o	Evolution is retarded because of more ionizing radiation = more life killing events  = slower evolution
+
