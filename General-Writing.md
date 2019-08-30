@@ -1,5 +1,5 @@
 o	
-o	Add try-fail sequences to conflicts.
+o	
 o	Remove Purple language unless it really adds the punch you want like at the end of the chapter
 o	Chapters have beginning middle and end, cut chapters at peak of excitement
 o	Strange Attractor Assay Terry Rosio
