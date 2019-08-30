@@ -1,1 +1,1 @@
-o	Workshop, 3D printed iron dome.  Magnesium and electrolysis Oxygen used to melt iron with a weak laser.
+o	3D printed iron dome.  Magnesium and electrolysis Oxygen used to melt iron with a weak laser.
