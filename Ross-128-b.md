@@ -1,7 +1,9 @@
 o	Wiki Information: 10.89 light years away. Tidally locked. Mass 1.35 Gravity 1.12 sunlight 1.38. Orbits sun every 9.9 days. No seasons. Monthly hurricane used for time reference.  Storm 1 is the beginning of time.
 
 o	My changes.
+
 	Eyeball World
+
 	Magnetic field twice as strong as earth – more iron than nickel in core moving faster.  Core temperature is hotter due to tidal heating  10 day Solar orbit.  Heating of iron in solar side of core cycles rapidly to cool side.  Magnetic field is unstable due to a lack of corolius force
 
 	Southern Pangea and Northern Oceanic Ice Age
