@@ -4,4 +4,4 @@ Diamonds have a density of 3.51g/cm3 therefore 1 L volume of doped solid ultra c
 Average density of the human lower abdominal cavity is 1.25g/cm3 giving a mass of 25 kg. 25/4= 6 Liters of battery space.
 Therefore each walker ultra capacitor could potentially hold 30,000 kw/hours. Enough energy to run 12 twenty first century homes for a year or enough energy to power an electric car for 5 years. Electric cars are charged when purchased and then don't have to be charged again for 100,000 miles.
 
-The shipboard battery is ten times the size of the walker battery at 100,000 kw/hours.  Enough to power the dome. 
+The shipboard battery is ten times the size of the walker battery at 100,000 kw/hours.  Enough to power the dome for 1.5 Earth years. 
