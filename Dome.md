@@ -9,3 +9,5 @@ o	Can't can't stay inside the Dome because it's too hot. Dome glass is scratched
 o	Dome made on pile of dirt then dirt removed. Hank has to find way to top.
 
 o	Need enough energy to run clean room to make solar cells and electronics
+
+Uses 62,000 kwh per year.
