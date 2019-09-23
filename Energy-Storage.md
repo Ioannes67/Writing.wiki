@@ -6,4 +6,4 @@ Therefore each walker ultra capacitor could potentially hold 30,000 kw/hours. En
 
 Electric cars are charged when purchased and then don't have to be charged again for 100,000 miles.
 
-The shipboard battery is ten times the size of the walker battery at 100,000 kw/hours.  Enough to power the dome for 1.5 Earth years. 
+The shipboard battery is ten times the size of the walker battery at 100,000 kw/hours.  Enough to power the dome for 10 Earth days. 
