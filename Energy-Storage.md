@@ -7,3 +7,5 @@ Therefore each walker ultra capacitor could potentially hold 30,000 kw/hours. En
 Electric cars are charged when purchased and then don't have to be charged again for 100,000 miles.
 
 The shipboard battery is ten times the size of the walker battery at 100,000 kw/hours.  Enough to power the dome for 10 Earth days. 
+
+Silver/Zinc batteries have an energy density of 350 Wh/L therefore 3L gives 1KWh need 150L for 50kWh, 300L for 100kWh, 1000L (1m diameter and 2m tall) for 350 kWh x3 gives 1000kWh run out of space in small dome after 30 batteries or 10,000kWh
