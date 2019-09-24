@@ -11,6 +11,6 @@ o	Dome made on pile of dirt then dirt removed. Hank has to find way to top.
 o	Need enough energy to run clean room to make solar cells and electronics
 
 Uses 10,000 kwh per day.
-Nagoya Dome announced that they held a ceremony earlier today to mark the completion of the installation of solar panels at the stadium. Construction began on June 4, 2014. A total 1,152 panels were installed. Officials expect the panels to produce about 62,000kWh a year. Therefore, 124,000 kWh on Bhoomi of 350,000 kWh per day needed. One half of the domes needs (350MWh per day).
+Nagoya Dome announced that they held a ceremony earlier today to mark the completion of the installation of solar panels at the stadium. Construction began on June 4, 2014. A total 1,152 panels were installed. Officials expect the panels to produce about 62,000kWh a year. Therefore, 124,000 kWh on Bhoomi of 350,000 kWh per day needed. One half of the domes needs (350MWh per day). Starts at 350MWh and goes down to 200MWh after solar cells block out sunlight.
 
 One quarter is provided by wind and one quarter by hydro.
